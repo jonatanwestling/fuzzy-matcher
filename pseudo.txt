@@ -1,0 +1,10 @@
+function fuzzy_match(pattern, subject)
+    index = 0
+
+    for char c in subject
+        if (c == pattern[index])
+            index++
+        
+        if (index == pattern.lenght)
+            return true
+    return false
